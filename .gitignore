@@ -160,3 +160,6 @@ node_modules/
 VERIFY*.md
 image.png
 tools/session-repair/
+
+# 用户自己的决策树：插件产生的数据，不进任何仓库
+.grill/
